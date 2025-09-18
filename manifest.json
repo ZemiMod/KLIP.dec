@@ -1,0 +1,26 @@
+{
+  "label": "KLIP.dec",
+  "tags": [
+    "webappOnly"
+  ],
+  "requires": [],
+  "version": "1.0.0",
+  "requiredVersions": {
+    "server": ">=0.0.0",
+    "client": ">=0.11.2"
+  },
+  "description": "A dasboard app for Klipper-based 3D printers.",
+  "author": "ZemiMod",
+  "start_url": "/index.html"
+  "platforms": [
+    "windows",
+    "linux",
+    "mac",
+    "mac64",
+    "macarm"
+  ],
+  "repository": "",
+  "homepage": "",
+  "id": "klip-dec",
+  "template": "min"
+}
